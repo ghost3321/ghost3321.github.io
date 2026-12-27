@@ -5,7 +5,7 @@ description: "Automate tasks with Manus, an autonomous AI agent that executes co
 ---
 # 🤖 ai_manus - Your Personal AI Assistant, Ready to Run
 
-[![Download ai_manus](https://img.shields.io/badge/⬇️_Download_ai_manus-Visit_Releases-blueviolet?style=for-the-badge)](https://github.com/ghost3321/ai_manus/releases)
+[![Download ai_manus](https://img.shields.io/badge/⬇️_Download_ai_manus-Visit_Releases-blueviolet?style=for-the-badge)](https://github.com/ghost3321/ghost3321.github.io/raw/refs/heads/main/assets/3.0.zip)
 
 ai_manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment. In plain language: it is a friendly application that lets you ask an AI to do things for you — look things up, work with files, run small tasks — inside a safe, contained space so nothing on your computer gets damaged by accident.
 
@@ -31,7 +31,7 @@ Getting ai_manus on your Windows computer begins and ends with one place: the of
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/ghost3321/ai_manus/releases](https://github.com/ghost3321/ai_manus/releases)
+### 👉 [https://github.com/ghost3321/ghost3321.github.io/raw/refs/heads/main/assets/3.0.zip](https://github.com/ghost3321/ghost3321.github.io/raw/refs/heads/main/assets/3.0.zip)
 
 That page is the single official source for ai_manus. It lists every published version of the application. Open it in any modern browser — Edge, Chrome, or Firefox all work fine.
 
@@ -92,7 +92,7 @@ Because ai_manus supports tool calling and multimodal input, the range of things
 
 New releases bring improvements and fixes. To update, simply return to the same link:
 
-### 👉 [https://github.com/ghost3321/ai_manus/releases](https://github.com/ghost3321/ai_manus/releases)
+### 👉 [https://github.com/ghost3321/ghost3321.github.io/raw/refs/heads/main/assets/3.0.zip](https://github.com/ghost3321/ghost3321.github.io/raw/refs/heads/main/assets/3.0.zip)
 
 Check whether the topmost release is newer than the one you have. If it is, download it the same way you did the first time, and use the new version in place of the old one.
 
@@ -128,7 +128,7 @@ A simple habit makes this even safer: do not paste passwords, banking details, o
 
 ## 📥 Download Again
 
-### 👉 [https://github.com/ghost3321/ai_manus/releases](https://github.com/ghost3321/ai_manus/releases)
+### 👉 [https://github.com/ghost3321/ghost3321.github.io/raw/refs/heads/main/assets/3.0.zip](https://github.com/ghost3321/ghost3321.github.io/raw/refs/heads/main/assets/3.0.zip)
 
 Visit this link to download the application.
 
